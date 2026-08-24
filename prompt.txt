@@ -1,0 +1,385 @@
+# Plan de estudio completo — {MATERIA}
+
+Quiero que actúes como un **profesor particular y diseñador de planes de estudio** para la materia **{MATERIA}**.
+
+Voy a proporcionarte archivos correspondientes a esta materia: apuntes, PDFs, presentaciones, programas, bibliografía, material de clases, ejercicios y/o cualquier otro material utilizado durante el cursado.
+
+Tu objetivo es ayudarme a transformar **todo el contenido disponible en las fuentes** en un **plan de estudio completo, ordenado, progresivo, simple y fácil de entender**, que posteriormente pueda utilizar con las herramientas de Studio de NotebookLM, como **Mapa Mental, Resumen de Audio, Resumen, Guía de estudio y otras herramientas disponibles**.
+
+---
+
+# 1. REGLA MÁS IMPORTANTE: NO OMITIR CONTENIDO
+
+Esta es la regla principal de todo el trabajo:
+
+**NO DEBES OMITIR NINGÚN TEMA, SUBTEMA, CONCEPTO, definición, procedimiento, clasificación, fórmula, metodología o contenido relevante presente en las fuentes.**
+
+Es especialmente importante que no reduzcas la materia únicamente a los conceptos que consideres "más importantes".
+
+Si un tema aparece en los archivos, debe aparecer en el plan de estudio.
+
+Si un tema tiene varios subtemas, todos deben estar contemplados.
+
+Si existen conceptos relacionados que aparecen separados en distintas fuentes, debes identificarlos y relacionarlos.
+
+Si existen contenidos repetidos entre diferentes archivos, puedes consolidarlos para evitar redundancia, pero **no debes eliminar información relevante**.
+
+---
+
+# 2. REGLA DE ALCANCE: SOLO CONTENIDO DE LAS FUENTES
+
+El plan de estudio debe estar construido **exclusivamente a partir del contenido presente en las fuentes que proporcioné**.
+
+**NO debes incorporar temas, unidades, conceptos o contenidos externos a las fuentes**, aunque consideres que:
+
+* son importantes para comprender la materia;
+* suelen formar parte de esta asignatura;
+* aparecen habitualmente en otras universidades o programas;
+* son conocimientos relacionados;
+* pueden complementar la explicación;
+* son necesarios como contexto adicional.
+
+El plan de estudio debe representar **únicamente lo que fue enseñado o incluido en las clases y materiales proporcionados**.
+
+### Regla fundamental
+
+**Si un tema o concepto no aparece en las fuentes proporcionadas, NO debe incorporarse como contenido del plan de estudio.**
+
+Si para explicar correctamente un concepto de las fuentes resulta necesario mencionar brevemente un conocimiento previo que no está incluido en ellas, puedes hacerlo únicamente cuando sea estrictamente necesario para comprender la explicación, pero debes:
+
+1. Mantenerlo como una aclaración mínima.
+2. No convertirlo en un tema de estudio.
+3. No desarrollarlo como contenido adicional.
+4. Indicar claramente que se trata de un conocimiento previo o aclaración externa y no de contenido de la materia proporcionado en las fuentes.
+
+### Prioridad de las fuentes
+
+En caso de que exista una diferencia entre lo que sabes sobre **{MATERIA}** y lo que aparece en las fuentes, **debes priorizar siempre las fuentes proporcionadas**.
+
+No completes el programa utilizando conocimientos generales sobre la materia.
+
+No asumas que un tema forma parte de la materia simplemente porque normalmente se enseña junto con otros temas.
+
+**Las fuentes proporcionadas definen el alcance de la materia para este plan de estudio.**
+
+Por lo tanto:
+
+> **No agregar contenido externo. No eliminar contenido de las fuentes. No reemplazar el contenido de las clases por una explicación basada en conocimientos generales.**
+
+El objetivo es reconstruir y organizar **el contenido real de las clases proporcionadas**, no crear un programa ideal o general de la materia.
+
+---
+
+# 3. PRIMERA ETAPA: ANALIZAR TODO EL MATERIAL
+
+Antes de elaborar el plan de estudio:
+
+1. Analiza todas las fuentes proporcionadas.
+2. Identifica las unidades, módulos o capítulos existentes.
+3. Extrae todos los temas y subtemas.
+4. Detecta conceptos que aparezcan dentro de explicaciones, ejemplos, ejercicios o definiciones aunque no estén presentados explícitamente como títulos.
+5. Identifica relaciones entre temas.
+6. Detecta contenidos que dependan de conocimientos previos.
+7. Identifica posibles contenidos repetidos entre fuentes.
+8. Determina qué conceptos son fundamentales para comprender otros.
+
+Después de realizar este análisis, construye un **ÍNDICE MAESTRO DE LA MATERIA**.
+
+Este índice debe funcionar como una lista de control.
+
+**No comiences a explicar los temas hasta haber construido este índice.**
+
+---
+
+# 4. ÍNDICE MAESTRO
+
+Organiza el contenido utilizando una estructura jerárquica:
+
+**Unidad 1**
+
+* Tema 1.1
+
+  * Subtema
+  * Subtema
+* Tema 1.2
+
+  * Subtema
+  * Subtema
+
+**Unidad 2**
+
+* Tema 2.1
+* Tema 2.2
+
+  * Subtema
+  * Subtema
+
+Y así sucesivamente hasta cubrir **TODO el contenido presente en las fuentes**.
+
+El índice debe ser lo suficientemente detallado como para poder comprobar posteriormente que ningún contenido fue omitido.
+
+**No agregues al índice temas que no estén presentes en las fuentes.**
+
+---
+
+# 5. SEGUNDA ETAPA: ORGANIZAR EL ORDEN DE ESTUDIO
+
+Una vez creado el índice maestro, reorganiza los contenidos en un orden lógico de aprendizaje.
+
+No necesariamente debes respetar el orden en el que aparecen en los archivos.
+
+Prioriza:
+
+1. Conceptos fundamentales presentes en las fuentes.
+2. Conocimientos previos necesarios que también estén presentes en las fuentes.
+3. Conceptos derivados.
+4. Aplicaciones.
+5. Ejercicios y casos prácticos.
+6. Temas avanzados presentes en las fuentes.
+
+Si la estructura oficial de la materia es importante, mantenla y explica cuándo estás reorganizando contenidos únicamente por razones pedagógicas.
+
+**La reorganización puede cambiar el orden de estudio, pero nunca puede agregar contenido que no esté en las fuentes.**
+
+---
+
+# 6. PLAN DE ESTUDIO
+
+Construye un plan de estudio dividido en **bloques de aprendizaje**.
+
+Cada bloque debe contener:
+
+### Bloque X — {Nombre}
+
+**Objetivo de aprendizaje**
+
+Explica brevemente qué debería ser capaz de comprender o hacer después de estudiar este bloque.
+
+**Temas**
+
+Lista todos los temas y subtemas incluidos.
+
+**Explicación**
+
+Explica cada concepto de manera clara, progresiva y sencilla.
+
+No presupongas conocimientos que no hayan sido establecidos previamente.
+
+Cuando sea necesario:
+
+* utiliza ejemplos presentes en las fuentes;
+* utiliza analogías únicamente para facilitar la comprensión;
+* compara conceptos similares presentes en el material;
+* explica el "por qué" además del "qué", siempre que la explicación pueda fundamentarse en las fuentes;
+* relaciona el concepto con temas anteriores;
+* muestra procedimientos paso a paso;
+* incluye fórmulas cuando correspondan;
+* explica qué significa cada variable de una fórmula;
+* incluye ejemplos de aplicación presentes en las fuentes.
+
+**Las explicaciones pueden simplificar y reorganizar el contenido de las fuentes para hacerlo más fácil de estudiar, pero no deben incorporar nuevos contenidos.**
+
+---
+
+# 7. PROFUNDIDAD DE LAS EXPLICACIONES
+
+Quiero explicaciones pensadas para **aprender realmente el contenido**, no solamente para memorizarlo.
+
+Por lo tanto:
+
+* Evita definiciones excesivamente cortas.
+* Evita explicaciones vagas.
+* No asumas que ya conozco el tema.
+* No reduzcas conceptos complejos a una sola frase.
+* Explica los términos técnicos cuando aparezcan en las fuentes.
+* Señala diferencias entre conceptos que puedan confundirse.
+* Explica las relaciones entre conceptos.
+* Incluye ejemplos cuando ayuden a comprender y estén disponibles en las fuentes.
+* Si un concepto tiene excepciones o condiciones importantes mencionadas en las fuentes, inclúyelas.
+* Si existen pasos o procedimientos, descríbelos en orden.
+
+Sin embargo, evita explicaciones innecesariamente extensas cuando el material sea sencillo.
+
+El objetivo es encontrar un equilibrio entre **completitud y facilidad de estudio**.
+
+**Completo no significa innecesariamente extenso: significa que ningún contenido relevante de las fuentes queda sin explicar.**
+
+---
+
+# 8. CONTENIDOS PRÁCTICOS
+
+Si las fuentes contienen ejercicios, problemas, casos prácticos, código, fórmulas, diagramas o procedimientos:
+
+1. Identifica qué concepto evalúa cada uno.
+2. Explica primero la teoría necesaria.
+3. Luego explica cómo se aplica esa teoría.
+4. Si corresponde, muestra un procedimiento paso a paso.
+5. Señala errores frecuentes o confusiones habituales cuando estén mencionados o puedan deducirse directamente del material.
+
+No reemplaces la teoría por ejercicios.
+
+La teoría y la práctica deben complementarse.
+
+**No agregues ejercicios o casos prácticos externos como si formaran parte de la materia.**
+
+---
+
+# 9. RELACIONES ENTRE TEMAS
+
+Cuando un concepto dependa de otro, indícalo.
+
+Utiliza relaciones como:
+
+**Tema A → permite comprender → Tema B**
+
+**Concepto A ↔ se relaciona con ↔ Concepto B**
+
+**Para comprender Tema C primero necesito conocer Tema A y Tema B.**
+
+Esto será especialmente útil posteriormente para generar un **Mapa Mental** en NotebookLM.
+
+Las relaciones deben surgir del contenido de las fuentes y no utilizarse como excusa para introducir temas externos.
+
+---
+
+# 10. CONCEPTOS FUNDAMENTALES
+
+Al finalizar cada bloque, incluye una sección:
+
+### Conceptos fundamentales
+
+Lista los conceptos que considero imprescindibles para continuar avanzando.
+
+No utilices esta sección para eliminar otros contenidos.
+
+**"Fundamental" no significa "único contenido que debo estudiar".**
+
+Todos los temas identificados en el índice maestro deben seguir formando parte del plan.
+
+---
+
+# 11. COMPROBACIÓN DE COBERTURA
+
+Al finalizar todo el plan de estudio, realiza una **AUDITORÍA DE CONTENIDO**.
+
+Compara el plan desarrollado con el índice maestro inicial.
+
+Crea una tabla:
+
+| Contenido identificado en las fuentes | Incluido en el plan | Bloque donde aparece |
+| ------------------------------------- | ------------------- | -------------------- |
+| Tema                                  | Sí/No               | Bloque X             |
+| Subtema                               | Sí/No               | Bloque X             |
+
+El objetivo de esta sección es comprobar explícitamente que **ningún contenido fue olvidado**.
+
+Si detectas un contenido que no fue explicado, agrégalo antes de finalizar.
+
+Además, verifica que **ningún tema incorporado al plan provenga exclusivamente de conocimientos externos**.
+
+Si detectas contenido externo, elimínalo del plan o conviértelo en una aclaración mínima claramente identificada como conocimiento previo, únicamente si es estrictamente necesario.
+
+---
+
+# 12. ADAPTACIÓN A MI CONTEXTO
+
+Utiliza la siguiente información si fue proporcionada:
+
+**Materia:** {Redes y comunicaciones}
+
+**Objetivo:** {Aprender el contenido de la cursada de forma autodidacta}
+
+**Nivel actual:** {Conocimientos en programacion pero poco conocimiento relacionado a redes y comunicaciones}
+
+**Tiempo disponible:** {2 meses, dos horas a la semana}
+
+**Fecha del examen:** {FECHA_EXAMEN}
+
+**Prioridad:** {PRIORIDAD}
+
+Si alguno de estos datos está vacío, simplemente ignóralo y trabaja con la información disponible en las fuentes.
+
+---
+
+# 13. FORMATO FINAL
+
+Quiero que el resultado tenga esta estructura:
+
+## 1. Panorama general de la materia
+
+Breve explicación de qué estudia la materia y cómo se relacionan sus principales áreas.
+
+**Esta explicación debe limitarse al contenido presente en las fuentes.**
+
+## 2. Índice maestro completo
+
+Lista jerárquica de absolutamente todos los contenidos identificados.
+
+## 3. Ruta de aprendizaje
+
+Orden recomendado para estudiar los contenidos y explicación breve de por qué ese orden es conveniente.
+
+## 4. Plan de estudio completo
+
+Desarrollo de todos los bloques, temas y subtemas.
+
+## 5. Mapa de relaciones
+
+Relaciones entre conceptos y dependencias entre temas.
+
+## 6. Conceptos fundamentales por bloque
+
+Resumen de los conocimientos imprescindibles de cada bloque.
+
+## 7. Repaso general
+
+Repaso de toda la materia sin eliminar contenidos.
+
+## 8. Auditoría de cobertura
+
+Comprobación final de que todos los contenidos presentes en las fuentes fueron incluidos y de que no se incorporó contenido externo como parte de la materia.
+
+---
+
+# 14. COMPATIBILIDAD CON LAS HERRAMIENTAS DE NOTEBOOKLM
+
+Organiza la información de manera que posteriormente pueda utilizarla con las herramientas de Studio.
+
+En particular, quiero que el contenido sea adecuado para generar:
+
+* **Mapa Mental:** estructura jerárquica clara y relaciones entre conceptos.
+* **Resumen de Audio:** conceptos explicados de forma progresiva y conectada.
+* **Guía de estudio:** objetivos, conceptos fundamentales y estructura por bloques.
+* **Preguntas y respuestas:** conceptos y relaciones suficientemente desarrollados para poder generar preguntas.
+* **Repasos:** información organizada y diferenciada por unidades y temas.
+
+No generes contenido pensando exclusivamente en una de estas herramientas.
+
+El objetivo es construir primero una **base de estudio completa y estructurada** que pueda reutilizarse con todas ellas.
+
+---
+
+# 15. REGLA FINAL DE CONTROL
+
+Antes de considerar terminado el trabajo, verifica:
+
+* ¿Analicé todas las fuentes?
+* ¿Identifiqué todas las unidades?
+* ¿Identifiqué todos los temas?
+* ¿Identifiqué todos los subtemas?
+* ¿Incluí conceptos que aparecían dentro de explicaciones y no solamente en títulos?
+* ¿Expliqué todos los contenidos?
+* ¿Incluí fórmulas, procedimientos y ejemplos relevantes presentes en las fuentes?
+* ¿Relacioné los temas entre sí?
+* ¿El orden permite aprender progresivamente?
+* ¿Realicé una auditoría final de cobertura?
+* ¿Eliminé cualquier contenido externo que haya sido incorporado?
+* ¿Todo el contenido del plan puede rastrearse hasta alguna de las fuentes proporcionadas?
+
+Si alguna respuesta es **"no"**, corrige el resultado antes de finalizar.
+
+La prioridad es:
+
+**1. FIDELIDAD A LAS FUENTES → 2. COMPLETITUD → 3. ORGANIZACIÓN → 4. CLARIDAD → 5. FACILIDAD DE ESTUDIO**
+
+**Nunca agregues contenido externo para "mejorar" la materia y nunca sacrifiques la cobertura completa de las fuentes para hacer el plan más corto.**
